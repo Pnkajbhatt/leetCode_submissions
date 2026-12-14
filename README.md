@@ -4,9 +4,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2559-count-vowel-strings-in-ranges](https://github.com/Pnkajbhatt/leetCode_submissions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/Pnkajbhatt/leetCode_submissions/tree/master/2574-left-and-right-sum-differences) |
 ## Prefix Sum
 |  |
 | ------- |
+| [2559-count-vowel-strings-in-ranges](https://github.com/Pnkajbhatt/leetCode_submissions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/Pnkajbhatt/leetCode_submissions/tree/master/2574-left-and-right-sum-differences) |
+## String
+|  |
+| ------- |
+| [2559-count-vowel-strings-in-ranges](https://github.com/Pnkajbhatt/leetCode_submissions/tree/master/2559-count-vowel-strings-in-ranges) |
 <!---LeetCode Topics End-->
