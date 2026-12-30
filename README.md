@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Pnkajbhatt/leetCode_submissions/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/Pnkajbhatt/leetCode_submissions/tree/master/0238-product-of-array-except-self) |
+| [0695-max-area-of-island](https://github.com/Pnkajbhatt/leetCode_submissions/tree/main/0695-max-area-of-island/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Pnkajbhatt/leetCode_submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Pnkajbhatt/leetCode_submissions/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/Pnkajbhatt/leetCode_submissions/tree/master/2171-removing-minimum-number-of-magic-beans) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Pnkajbhatt/leetCode_submissions/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0695-max-area-of-island](https://github.com/Pnkajbhatt/leetCode_submissions/tree/main/0695-max-area-of-island/) | Medium |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Pnkajbhatt/leetCode_submissions/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Simulation
 | Problem Name | Difficulty |
@@ -68,4 +70,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Pnkajbhatt/leetCode_submissions/tree/main/0073-set-matrix-zeroes/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0695-max-area-of-island](https://github.com/Pnkajbhatt/leetCode_submissions/tree/main/0695-max-area-of-island/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0695-max-area-of-island](https://github.com/Pnkajbhatt/leetCode_submissions/tree/main/0695-max-area-of-island/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0695-max-area-of-island](https://github.com/Pnkajbhatt/leetCode_submissions/tree/main/0695-max-area-of-island/) | Medium |
 <!---LeetCode Topics End-->
